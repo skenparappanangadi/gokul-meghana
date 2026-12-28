@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/og.jpg",
+      "destination": "/assets/og.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!assets/|\\.well-known/|song\\.mp3$|index\\.html$|robots\\.txt$|favicon\\.ico$|apple-touch-icon).+)",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
